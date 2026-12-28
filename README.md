@@ -2,6 +2,8 @@
 
 Hestia Pure is a simple Hugo theme built with Pure.css.
 
+[Live demo](https://diwao.github.io/hestia-pure/)
+
 ![screenshot](https://raw.githubusercontent.com/diwao/hestia-pure/master/static/image/theme/screenshot.png)
 
 ## Requirements
@@ -62,6 +64,8 @@ hugo server --source exampleSite --themesDir ../.. --theme hestia-pure --logLeve
 ```
 
 The Hugo build workflow tests the minimum supported and current verified Hugo releases on PRs and branch pushes. It does not deploy the example site.
+
+The separate **Demo site** workflow builds the example on pull requests and publishes to GitHub Pages only from `master`. Enable GitHub Actions as the Pages publishing source in the repository settings before the first deployment.
 
 ## License
 

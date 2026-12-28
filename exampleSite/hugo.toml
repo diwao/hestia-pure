@@ -6,9 +6,7 @@ theme = "hestia-pure"
 [params]
 description = "A minimal example site for the Hestia Pure theme."
 keywords = "hugo,theme,blog"
-twitter = "example"
-github = "example"
-facebook = "example"
+github = "diwao"
 googleAnalytics = ""
 googleCustomSearch = ""
 

@@ -6,7 +6,8 @@ Hestia Pure is a simple Hugo theme built with Pure.css.
 
 ## Requirements
 
-- Hugo 0.161.1 or newer
+- Hugo 0.161.1 or newer (tested with 0.161.1 and 0.173.2)
+- Use the latest security-patched Hugo release for production sites
 - No external asset build step is required
 
 ## Installation
@@ -29,7 +30,7 @@ The recommended configuration shape is:
 
 ```toml
 baseURL = "https://example.com/"
-languageCode = "en-US"
+locale = "en-US"
 title = "Example Site"
 theme = "hestia-pure"
 
@@ -48,7 +49,7 @@ profile = "A short profile shown in the footer."
 image = "image/theme/author.png"
 ```
 
-For compatibility, the theme still reads the legacy lowercase `googleanalytics` and `googlecustomsearch` parameter names. Author information should use `[params.author]` on current Hugo versions; the legacy top-level `[author]` configuration is no longer supported.
+If upgrading an existing site, replace the removed `languageCode` configuration key with `locale`. For compatibility, the theme still reads the legacy lowercase `googleanalytics` and `googlecustomsearch` parameter names. Author information should use `[params.author]` on current Hugo versions; the legacy top-level `[author]` configuration is no longer supported.
 
 ## Development
 
@@ -59,6 +60,8 @@ You can run the bundled example site with:
 ```sh
 hugo server --source exampleSite --themesDir ../.. --theme hestia-pure --logLevel info
 ```
+
+The Hugo build workflow tests the minimum supported and current verified Hugo releases on PRs and branch pushes. It does not deploy the example site.
 
 ## License
 
